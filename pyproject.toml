@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srec-converter"
+version = "0.1.0"
+description = "Convert address:hex dumps to Motorola S-record files"
+readme = "README_SREC.md"
+requires-python = ">=3.8"
+authors = [ { name = "Valentina" } ]
+
+[project.scripts]
+srec-converter = "srec_converter:main"
